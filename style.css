@@ -70,6 +70,8 @@ nav a:hover{color:var(--text)}
 .faq details p{margin:0;padding:0 20px 18px;color:#c3c3cd}
 
 footer{border-top:1px solid var(--line);padding-top:28px;padding-bottom:40px;color:var(--dim);font-size:.9rem}
+footer .badges{margin-top:16px}
+footer .badges img{display:block;height:58px;width:auto}
 .doc{max-width:760px;padding:48px 0 64px}
 .doc h1{font-size:2.2rem}
 .doc h2{font-size:1.1rem;margin:2em 0 .6em}
